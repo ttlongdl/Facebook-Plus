@@ -41,8 +41,6 @@ FacebookPlus_FILES = \
 	src/Features/Feed/FBPFeedHooks.xm \
 	src/Features/Feed/FBPFeedSurveyHooks.xm \
 	src/Features/Ads/FBPAdsHooks.xm \
-	src/Features/Audio/FBPAudioFocus.xm \
-	src/Features/Audio/FBPBackgroundPlay.xm \
 	src/Features/Comments/FBPCommentHooks.xm \
 	src/Features/Reels/FBPReelsSurveyHooks.xm \
 	src/Features/Reels/FBPReelsMidCardHooks.xm \
