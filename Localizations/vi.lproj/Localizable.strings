@@ -215,8 +215,6 @@
 "row.anonstories.title" = "Xem tin ẩn danh";
 "row.appicon.desc" = "Chọn biểu tượng ứng dụng thay thế.";
 "row.appicon.title" = "Biểu tượng ứng dụng";
-"row.audiofocus.desc" = "Video trong bảng tin tự chạy sẽ im tiếng để nhạc hoặc podcast tiếp tục; chạm có chủ ý vào một video, Reel hay tin sẽ đưa tiếng sang đó.";
-"row.audiofocus.title" = "Giữ âm thanh của ứng dụng khác";
 "row.autoclear.title" = "Xóa bộ nhớ đệm khi khởi chạy";
 "row.cacheschedule.12h" = "12 giờ";
 "row.cacheschedule.24h" = "24 giờ";

@@ -215,8 +215,6 @@
 "row.anonstories.title" = "स्टोरी गुमनाम रूप से देखें";
 "row.appicon.desc" = "कोई वैकल्पिक ऐप आइकन चुनें।";
 "row.appicon.title" = "ऐप आइकन";
-"row.audiofocus.desc" = "फ़ीड के वीडियो अपने आप चलें तो चुप रहते हैं, ताकि संगीत या पॉडकास्ट चलता रहे; किसी वीडियो, Reel या Story पर जानबूझकर टैप करने पर आवाज़ वहीं चली जाती है।";
-"row.audiofocus.title" = "दूसरे ऐप का ऑडियो चलने दें";
 "row.autoclear.title" = "शुरू होने पर कैश साफ़ करें";
 "row.cacheschedule.12h" = "12 घंटे";
 "row.cacheschedule.24h" = "24 घंटे";

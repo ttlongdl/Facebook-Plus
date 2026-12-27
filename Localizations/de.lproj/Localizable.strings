@@ -215,8 +215,6 @@
 "row.anonstories.title" = "Storys anonym ansehen";
 "row.appicon.desc" = "Ein alternatives App-Symbol wählen.";
 "row.appicon.title" = "App-Symbol";
-"row.audiofocus.desc" = "Von selbst laufende Feed-Videos bleiben stumm, damit Musik oder Podcasts weiterlaufen; ein bewusster Tipp auf ein Video, Reel oder eine Story holt den Ton dorthin.";
-"row.audiofocus.title" = "Ton anderer Apps weiterlaufen lassen";
 "row.autoclear.title" = "Cache beim Start leeren";
 "row.cacheschedule.12h" = "12 Stunden";
 "row.cacheschedule.24h" = "24 Stunden";

@@ -215,8 +215,6 @@
 "row.anonstories.title" = "스토리 익명으로 보기";
 "row.appicon.desc" = "다른 앱 아이콘을 선택합니다.";
 "row.appicon.title" = "앱 아이콘";
-"row.audiofocus.desc" = "피드에서 저절로 재생되는 동영상은 음소거로 두어 음악이나 팟캐스트가 계속 재생되게 합니다. 동영상, 릴스, 스토리를 직접 탭하면 그쪽으로 소리가 넘어갑니다.";
-"row.audiofocus.title" = "다른 앱 소리 유지";
 "row.autoclear.title" = "실행 시 캐시 지우기";
 "row.cacheschedule.12h" = "12시간";
 "row.cacheschedule.24h" = "24시간";

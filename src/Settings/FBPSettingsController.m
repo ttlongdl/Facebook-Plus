@@ -322,11 +322,8 @@ static UIImage *FBPSettingsIcon(NSString *name) {
     //
     // So a long description was measured against one width and laid out
     // against another. It re-wrapped, the row came out a line short, and the
-    // text under the title shifted. It showed on the first row of General,
-    // "Keep Other Apps' Audio", which carries the longest description on the
-    // page, and it moved again on every reloadData, a settings reset included,
-    // because which recycled cell a row was handed decided which width it had
-    // been measured by.
+    // text under the title shifted on reloadData because recycled cells
+    // could be measured with the previous row's accessory width.
     //
     // The stack's trailing constraint says the width now, before the table
     // asks for a height, and the labels fill it.
@@ -1128,7 +1125,6 @@ static NSArray<NSDictionary *> *FBPCategoryCatalog(void) {
         @{ kRowTitle : FBPL(@"cat.general.title"), kRowDesc : FBPL(@"cat.general.summary"),
            kRowIcon : @"setting", kRowCategory : @[
             FBPSection(nil, @[
-                FBPSwitchRow(FBPKeyAudioFocus, FBPL(@"row.audiofocus.title"), FBPL(@"row.audiofocus.desc"), @"speaker.wave.2.fill"),
                 FBPSwitchRow(FBPKeyLinksInSafari, FBPL(@"row.linksinsafari.title"), FBPL(@"row.linksinsafari.desc"), @"safari.fill"),
                 FBPActionRow(kActionLanguage, FBPL(@"row.language.title"), nil, @"globe", NO),
             ]),
