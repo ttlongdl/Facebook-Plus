@@ -43,6 +43,9 @@ static NSString *const kSuiteName = @"com.shajon.fbplus";
         FBPKeyNoGroupSuggestions : @YES,
         FBPKeyNoSuggestedPages : @YES,
         FBPKeyNoSurveys        : @YES,
+        // Opt in: hiding a reminder does not fix the underlying OS vulnerability.
+        FBPKeyHideOSUpgradeInterstitial : @NO,
+        FBPKeyHideOSUpgradeMegaphone : @NO,
         FBPKeyNoAILabels       : @YES,
         FBPKeyKeepFeedPosition : @YES,
         FBPKeyStartupFeeds     : @NO,

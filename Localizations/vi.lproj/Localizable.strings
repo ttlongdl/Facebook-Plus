@@ -408,3 +408,12 @@
 "welcome.start" = "Bắt đầu";
 "welcome.stories.desc" = "Mở một tin mà không có xác nhận đã đọc nào rời khỏi thiết bị. Bạn chỉ gửi nếu và khi bạn muốn.";
 "welcome.stories.title" = "Xem mà không bị thấy";
+
+// Fork: OS upgrade promotion filters (experimental)
+"row.osupgrade.interstitial.title" = "Ẩn cảnh báo cập nhật iOS toàn màn hình";
+"row.osupgrade.interstitial.desc" = "Thử nghiệm: chỉ ẩn lời nhắc nâng cấp hệ điều hành toàn màn hình trên Facebook 591.0.0.";
+"row.osupgrade.megaphone.title" = "Ẩn banner cập nhật iOS";
+"row.osupgrade.megaphone.desc" = "Thử nghiệm: chỉ ẩn banner nhắc nâng cấp iOS trên Facebook 591.0.0.";
+"row.osupgrade.confirm.title" = "Ẩn lời nhắc cập nhật phần mềm?";
+"row.osupgrade.confirm.message" = "Chỉ thay đổi việc hiển thị lời nhắc nâng cấp iOS của Facebook, không vá lỗ hổng iOS. Không can thiệp các cảnh báo đăng nhập và bảo mật khác.";
+"row.osupgrade.confirm.enable" = "Bật";

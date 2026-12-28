@@ -1135,6 +1135,14 @@ static NSArray<NSDictionary *> *FBPCategoryCatalog(void) {
                 FBPActionRow(kActionLanguage, FBPL(@"row.language.title"), nil, @"globe", NO),
             ]),
             FBPSection(nil, @[
+                FBPSwitchRowConfirm(FBPKeyHideOSUpgradeInterstitial, FBPL(@"row.osupgrade.interstitial.title"),
+                    FBPL(@"row.osupgrade.interstitial.desc"), @"alert", FBPL(@"row.osupgrade.confirm.title"),
+                    FBPL(@"row.osupgrade.confirm.message"), FBPL(@"row.osupgrade.confirm.enable")),
+                FBPSwitchRowConfirm(FBPKeyHideOSUpgradeMegaphone, FBPL(@"row.osupgrade.megaphone.title"),
+                    FBPL(@"row.osupgrade.megaphone.desc"), @"alert", FBPL(@"row.osupgrade.confirm.title"),
+                    FBPL(@"row.osupgrade.confirm.message"), FBPL(@"row.osupgrade.confirm.enable")),
+            ]),
+            FBPSection(nil, @[
                 FBPSwitchRow(FBPKeyAutoClearCache, FBPL(@"row.autoclear.title"), nil, @"arrow.triangle.2.circlepath"),
                 FBPCacheScheduleRow(),
                 FBPActionRow(kActionClearCache, FBPL(@"row.clearcache.title"), nil, @"trash.fill", NO),

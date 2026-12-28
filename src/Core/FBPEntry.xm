@@ -18,6 +18,7 @@ extern void FBPInitTelemetryHooks(void);
 extern void FBPInitHistoryHooks(void);
 extern void FBPInitLanguagePackHooks(void);
 extern void FBPInitFeedSurveyHooks(void);
+extern void FBPInitSecurityWarningBlocker(void);
 extern void FBPInitFeedMessengerBarHooks(void);
 extern void FBPInitAdsHooks(void);
 extern void FBPInitCommentHooks(void);
@@ -65,6 +66,7 @@ static void FBPInstallHooks(void) {
     FBPInitHistoryHooks();
     FBPInitLanguagePackHooks();
     FBPInitFeedSurveyHooks();
+    FBPInitSecurityWarningBlocker();
     FBPInitFeedMessengerBarHooks();
     FBPInitAdsHooks();
     FBPInitCommentHooks();

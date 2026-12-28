@@ -54,6 +54,8 @@ extern NSString *const FBPKeyNoThreads;         // Remove the Threads promo unit
 extern NSString *const FBPKeyNoGroupSuggestions;// Remove "groups you should join"
 extern NSString *const FBPKeyNoSuggestedPages;  // Remove "suggested pages for you"
 extern NSString *const FBPKeyNoSurveys;         // Remove "are you interested in this post?" surveys
+extern NSString *const FBPKeyHideOSUpgradeInterstitial;
+extern NSString *const FBPKeyHideOSUpgradeMegaphone;
 extern NSString *const FBPKeyNoAILabels;        // Hide the "made with AI" badge
 extern NSString *const FBPKeyKeepFeedPosition;  // Come back to the feed where you left it
 extern NSString *const FBPKeyStartupFeeds;      // Open the Feeds page, newest first, at launch

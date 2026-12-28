@@ -40,6 +40,7 @@ FacebookPlus_FILES = \
 	src/Features/Language/FBPLanguagePackHooks.xm \
 	src/Features/Feed/FBPFeedHooks.xm \
 	src/Features/Feed/FBPFeedSurveyHooks.xm \
+	src/Features/Update/FBPSecurityWarningBlocker.xm \
 	src/Features/Feed/FBPFeedMessengerBarHooks.xm \
 	src/Features/Ads/FBPAdsHooks.xm \
 	src/Features/Marketplace/FBPMarketplaceSuggestions.m \

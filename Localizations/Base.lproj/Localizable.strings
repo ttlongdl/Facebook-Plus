@@ -442,3 +442,12 @@
 "welcome.start" = "Get Started";
 "welcome.stories.desc" = "Open a story and no read receipt leaves your device — you send it only if and when you decide to.";
 "welcome.stories.title" = "Slip in unseen";
+
+// Fork: OS upgrade promotion filters (experimental)
+"row.osupgrade.interstitial.title" = "Hide iOS Upgrade Interstitial";
+"row.osupgrade.interstitial.desc" = "Experimental: hides the full-screen OS upgrade promotion on Facebook 591.0.0 only.";
+"row.osupgrade.megaphone.title" = "Hide iOS Upgrade Banner";
+"row.osupgrade.megaphone.desc" = "Experimental: hides the OS upgrade banner on Facebook 591.0.0 only.";
+"row.osupgrade.confirm.title" = "Hide software update reminder?";
+"row.osupgrade.confirm.message" = "This only changes whether Facebook displays an OS upgrade promotion. It does not patch iOS vulnerabilities. Other security and sign-in alerts are unchanged.";
+"row.osupgrade.confirm.enable" = "Enable";
