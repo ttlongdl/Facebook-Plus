@@ -232,8 +232,6 @@
 "row.anonstories.title" = "مشاهدة القصص بشكل مجهول";
 "row.appicon.desc" = "اختيار أيقونة تطبيق بديلة.";
 "row.appicon.title" = "أيقونة التطبيق";
-"row.audiofocus.desc" = "تبقى مقاطع الموجز التي تُشغَّل تلقائياً صامتة كي تستمر الموسيقى أو البودكاست؛ أما النقر المتعمّد على مقطع أو Reel أو قصة فينقل الصوت إليه.";
-"row.audiofocus.title" = "أبقِ صوت التطبيقات الأخرى";
 "row.autoclear.title" = "مسح ذاكرة التخزين عند التشغيل";
 "row.cacheschedule.12h" = "12 ساعة";
 "row.cacheschedule.24h" = "24 ساعة";
