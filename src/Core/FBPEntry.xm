@@ -3,7 +3,6 @@
 
 #import "FBPlus.h"
 #import "FBPPrefs.h"
-#import "../Features/Audio/FBPBackgroundPlay.h"
 
 #import <mach-o/dyld.h>
 
@@ -43,7 +42,6 @@ extern void FBPInitLinkHooks(void);
 extern void FBPInitLinkBridge(void);
 extern void FBPInitCallBlocker(void);
 extern void FBPInitSidebarHooks(void);
-extern void FBPInitAudioFocus(void);
 
 /// Settles off the main thread whether this device can decode AV1, so the first
 /// caller is not the DASH reader on the main thread. `extern "C"`, unlike the
@@ -92,8 +90,6 @@ static void FBPInstallHooks(void) {
     FBPInitLinkBridge();
     FBPInitCallBlocker();
     FBPInitSidebarHooks();
-    FBPInitAudioFocus();
-    FBPInitBackgroundPlay();
 }
 
 /// Facebook links only FBSharedFramework at launch and dlopens the rest, so a

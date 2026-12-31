@@ -237,8 +237,6 @@
 "row.anonstories.title" = "匿名觀看限時動態";
 "row.appicon.desc" = "選擇替換的 App 圖示。";
 "row.appicon.title" = "App 圖示";
-"row.audiofocus.desc" = "動態消息裡自動播放的影片保持靜音，好讓音樂或 Podcast 繼續；特意點一下影片、Reel 或限時動態，聲音才會轉過去。";
-"row.audiofocus.title" = "保留其他 App 的聲音";
 "row.autoclear.title" = "啟動時清除快取";
 "row.cacheschedule.12h" = "12 小時";
 "row.cacheschedule.24h" = "24 小時";

@@ -237,8 +237,6 @@
 "row.anonstories.title" = "Ver historias de forma anónima";
 "row.appicon.desc" = "Elegir un icono de app alternativo.";
 "row.appicon.title" = "Icono de la app";
-"row.audiofocus.desc" = "Los vídeos del feed que se reproducen solos siguen en silencio para que la música o los pódcast no se corten; tocar a propósito un vídeo, un Reel o una historia lleva el sonido allí.";
-"row.audiofocus.title" = "Mantener el audio de otras apps";
 "row.autoclear.title" = "Vaciar caché al iniciar";
 "row.cacheschedule.12h" = "12 horas";
 "row.cacheschedule.24h" = "24 horas";

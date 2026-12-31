@@ -237,8 +237,6 @@
 "row.anonstories.title" = "স্টোরি বেনামে দেখুন";
 "row.appicon.desc" = "বিকল্প একটি অ্যাপ আইকন বেছে নিন।";
 "row.appicon.title" = "অ্যাপ আইকন";
-"row.audiofocus.desc" = "ফিডের ভিডিও নিজে থেকে চললে নিঃশব্দ থাকে, যাতে গান বা পডকাস্ট চলতে থাকে; কোনো ভিডিও, Reel বা Story-তে ইচ্ছে করে ট্যাপ করলে শব্দ সেখানে যায়।";
-"row.audiofocus.title" = "অন্য অ্যাপের অডিও চালু রাখুন";
 "row.autoclear.title" = "চালু হলে ক্যাশ পরিষ্কার করুন";
 "row.cacheschedule.12h" = "১২ ঘণ্টা";
 "row.cacheschedule.24h" = "২৪ ঘণ্টা";

@@ -113,9 +113,6 @@ extern NSString *const FBPKeyFontScale;         // Text size multiplier, any fon
 extern NSString *const FBPKeyMetaPlus;          // Unlock paid subscriber benefits for preview
 extern NSString *const FBPKeyMetaPlusMode;      // Unlock method: "direct" (force gates) or "trial" (simulate an active trial)
 
-// Audio
-extern NSString *const FBPKeyAudioFocus;        // Leave other apps' audio alone during passive playback
-
 // Links
 extern NSString *const FBPKeyLinksInSafari;     // Open external links in the default browser
 

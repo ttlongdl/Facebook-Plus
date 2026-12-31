@@ -237,8 +237,6 @@
 "row.anonstories.title" = "匿名查看快拍";
 "row.appicon.desc" = "选择其他应用图标。";
 "row.appicon.title" = "应用图标";
-"row.audiofocus.desc" = "动态里自动播放的视频保持静音，好让音乐或播客继续；特意点一下视频、Reel 或快拍，声音才会转过去。";
-"row.audiofocus.title" = "保留其他应用的声音";
 "row.autoclear.title" = "启动时清理缓存";
 "row.cacheschedule.12h" = "12 小时";
 "row.cacheschedule.24h" = "24 小时";

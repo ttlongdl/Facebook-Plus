@@ -16,6 +16,8 @@
 
 ---
 
+**Fork compatibility:** Audio focus is managed by the independent [FBAudioFix](https://github.com/ttlongdl/FBAudioFix) tweak (v0.3.21). Upstream audio focus and background playback are intentionally excluded; native PiP remains available.
+
 ## ✨ Features
 
 <table>
@@ -36,8 +38,6 @@
     <tr><td>Reorder the buttons by dragging them into the order you want; the order is kept and applies to every tab Facebook offers</td></tr>
     <tr><td>Feeds button in the bar (off by default): Facebook's own Feeds page, newest posts first, one tap away, with the pill moving to it like any other tab</td></tr>
     <tr><td>Open On: choose which tab the app opens on, Feeds included, instead of always landing on Home</td></tr>
-    <tr><td nowrap rowspan="2">🔊 <b>Audio</b></td><td>Keep Other Apps' Audio: passive feed videos stay muted so music or a podcast keeps playing, while a deliberate tap on a video, Reel or Story takes the sound</td></tr>
-    <tr><td>A Reel carries on playing when you pull down Control Center or the notification panel, instead of stopping the moment the app is no longer in front, and without Facebook taking over the Dynamic Island as the now-playing app</td></tr>
     <tr><td nowrap>🧹 <b>Cache</b></td><td>Scheduled automatic cache cleanup (every 12h, 24h, or off) running safely at startup without breaking feed pagination or deleting user sessions</td></tr>
     <tr><td nowrap>📞 <b>Calls</b></td><td>Silently block incoming VoIP and Messenger calls</td></tr>
     <tr><td nowrap rowspan="2">✅ <b>Confirmations</b></td><td>Opt-in prompts that catch accidental taps, with Cancel to stop the action</td></tr>
@@ -283,7 +283,6 @@ ones are missing, and exports the result as JSON for a bug report.
 │   │   ├── Ads                    # Feed, video, story & Marketplace ad removal (feed chokepoint + RN/GraphQL)
 │   │   ├── AppChrome              # UI settings gesture (TabBar, Wordmark long-press & Settings Button)
 │   │   ├── AppIcons               # Custom app-icon picker logic
-│   │   ├── Audio                  # Audio-focus manager: passive playback leaves other apps' sound alone
 │   │   ├── Cache                  # Scheduled automatic cache cleaner and manual cache sweep
 │   │   ├── Calls                  # Incoming Call Blocker (PushKit & CallKit interceptors)
 │   │   ├── Comments               # Affiliate/product banner, quick reaction strip, and the sort a post opens on

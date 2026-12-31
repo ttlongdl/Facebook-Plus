@@ -237,8 +237,6 @@
 "row.anonstories.title" = "ストーリーズを匿名で見る";
 "row.appicon.desc" = "別のアプリアイコンを選びます。";
 "row.appicon.title" = "アプリアイコン";
-"row.audiofocus.desc" = "フィードで勝手に再生される動画は消音のままなので、音楽やポッドキャストが途切れません。動画・リール・ストーリーズを自分でタップしたときだけ、音がそちらへ移ります。";
-"row.audiofocus.title" = "他アプリの音を止めない";
 "row.autoclear.title" = "起動時にキャッシュを消去";
 "row.cacheschedule.12h" = "12時間";
 "row.cacheschedule.24h" = "24時間";
